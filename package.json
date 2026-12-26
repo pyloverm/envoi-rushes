@@ -1,0 +1,9 @@
+{
+  "name": "envoi-rushes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Envoi de photos et videos du telephone vers le PC en wifi local",
+  "main": "serveur-rushes.js",
+  "scripts": { "start": "node serveur-rushes.js" },
+  "engines": { "node": ">=18" }
+}
